@@ -190,4 +190,8 @@ export class Word {
       }
     }
   }
+
+  toString(): string {
+    return this.base;
+  }
 }

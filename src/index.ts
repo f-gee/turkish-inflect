@@ -5,3 +5,4 @@ export { Word } from "./word";
 export { Phrase } from "./phrase";
 export { inflectNoun, inflectVerb } from "./inflect";
 export { isVowel, isFrontVowel, isHardConsonant as isHardCons, isDiscontinuousHardConsonant as isDiscHardCons, generateVowel } from "./utils";
+export type { Person, NounCase, VerbTense } from "./cases";

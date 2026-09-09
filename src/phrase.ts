@@ -35,4 +35,8 @@ export class Phrase {
     this.words.unshift(...p.words);
     // lastWord unaffected — prepending can't change the last word
   }
+
+  toString(): string {
+    return this.words.map(w => w.toString()).join(" ");
+  }
 }
