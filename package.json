@@ -1,6 +1,6 @@
 {
 	"name": "turkish-inflect",
-	"version": "0.1.10",
+	"version": "0.1.11",
 	"description": "Turkish noun and verb inflection: vowel harmony, consonant mutation, and case/tense suffixes.",
 	"keywords": [
 		"turkish",
@@ -52,7 +52,7 @@
 		"lint": "eslint src test",
 		"prepublishOnly": "npm run build && npm test",
 		"release": "commit-and-tag-version",
-		"release:full": "npm run release && git push origin main && git push origin $(git describe --tags --abbrev=0)"
+		"release:full": "npm run release && git push --follow-tags"
 	},
 	"devDependencies": {
 		"commit-and-tag-version": "^13.2.0",
