@@ -123,7 +123,8 @@ export function inflectNoun(inputPhrase: string, inputMode: NounCaseInput, perso
 
 	const phrase = new Phrase(inputPhrase);
 	const mode = normalizeNounCase(inputMode);
-	return inflectNoun_phrase(phrase, mode, person).lastWord?.base ?? "";
+	//return inflectNoun_phrase(phrase, mode, person).lastWord?.base ?? "";
+	return inflectNoun_phrase(phrase, mode, person).toString();
 }
 
 /**
@@ -290,5 +291,6 @@ export function inflectVerb(inputPhrase: string, inputTense: VerbTenseInput, per
 
 	const phrase = new Phrase(inputPhrase);
 	const tense = normalizeVerbTense(inputTense);
-	return inflectVerb_phrase(phrase, tense, person).lastWord?.base ?? "";
+	//return inflectVerb_phrase(phrase, tense, person).lastWord?.base ?? "";
+	return inflectVerb_phrase(phrase, tense, person).toString();
 }
