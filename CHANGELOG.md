@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.12](https://github.com/tm4to/turkish-inflect/compare/v0.1.11...v0.1.12) (2026-09-10)
+
+### Bug Fixes
+
+* handle multiple words ([88cabb0](https://github.com/tm4to/turkish-inflect/commit/88cabb01f72b4726508f5880c07e75bb089ee08e))
 ## [0.1.11](https://github.com/tm4to/turkish-inflect/compare/v0.1.10...v0.1.11) (2026-09-10)
 ## [0.1.10](https://github.com/tm4to/turkish-inflect/compare/v0.1.9...v0.1.10) (2026-09-10)
 ## [0.1.9](https://github.com/tm4to/turkish-inflect/compare/v0.1.8...v0.1.9) (2026-09-09)
