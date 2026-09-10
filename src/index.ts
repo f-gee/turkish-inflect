@@ -3,6 +3,6 @@
 
 export { Word } from "./word";
 export { Phrase } from "./phrase";
-export { inflectNoun, inflectVerb } from "./inflect";
+export { inflectNoun, inflectVerb, inflectNoun_phrase, inflectVerb_phrase } from "./inflect";
 export { isVowel, isFrontVowel, isHardConsonant as isHardCons, isDiscontinuousHardConsonant as isDiscHardCons, generateVowel } from "./utils";
 export type { Person, NounCase, VerbTense } from "./cases";
